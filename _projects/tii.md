@@ -73,6 +73,21 @@ For the drone deployment, we designed a custom lightweight backpack that securel
     Design of the 0.9 kg backpack and its servo lock/unlock mechanism.
 </div>
 
+To engage and disengage the servos for takeoff, I designed a custom PCB around a Teensy 4.0 microcontroller, which receives lock and release commands from the humanoid's main computer and drives the four servos. Two onboard LEDs indicate whether the mechanism is open or locked.
+
+<!-- Servo PCB -->
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/tii/pcb_design.png" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/tii/pcb_hardware.jpeg" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    The servo control board I designed: the PCB layout (left) and the assembled board with the Teensy 4.0, four servo connectors, and open/lock indicator LEDs (right).
+</div>
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0" style="text-align: center;">
         <div style="display: inline-block; width: 80%;">
