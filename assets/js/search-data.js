@@ -123,6 +123,11 @@ ninja.data = [{
           description: "Locomotion implementation for a biped robot with thrust assistance.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/flying_humanoid/";
+            },},{id: "projects-familiar-machines-amp-magic",
+          title: 'Familiar Machines &amp;amp; Magic',
+          description: "Reinforcement learning-based locomotion and sim-to-real transfer for a quadrupedal companion robot.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/fmm/";
             },},{id: "projects-low-cost-dynamics-amp-controls-platform",
           title: 'Low-cost Dynamics &amp;amp; Controls Platform',
           description: "Experimental platforms to provide affordable, simple alternatives to traditional lab equipment, giving students more opportunities in dynamics and control.",
