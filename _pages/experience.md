@@ -9,7 +9,7 @@ display_categories: [Engineering, R&D]
 horizontal: false
 ---
 
-I am an engineer with experience across robotics and aerospace systems at institutions including MIT Lincoln Lab, Raytheon, NASA JPL, Stanford, and Caltech, and SETI Institute. I’ve developed software and hardware for robot and space-flight hardware, and contributed to major projects such as the Mars Perseverance Rover. **My background spans mechanical design, software for robotics, and hands-on experimental validation.**
+I am an engineer with experience in robotics and aerospace systems at Familiar Machines & Magic, Caltech, NASA JPL, MIT Lincoln Lab, Raytheon, and Stanford. **My background spans mechanical design, software for robotics, and hands-on experimental validation.**
 
 <!-- pages/experience.md -->
 <div class="projects">

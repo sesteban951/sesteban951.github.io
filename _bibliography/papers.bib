@@ -1,10 +1,23 @@
 ---
 ---
 
-@article{esteban2026shooting,
+@article{mestres2026towards,
+  title={Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots},
+  author={Mestres, Pol and Gabbita, Varun and Siu, Jason H K and Esteban, Sergio A and Serneke, Hampus and Burdick, Joel W and Ames, Aaron D},
+  journal={arXiv preprint arXiv:2611.19616},
+  year={2026},
+  note={Submitted to Learning for Dynamics and Control Conference (L4DC)},
+  arxiv={2611.19616},
+  pdf={https://arxiv.org/pdf/2611.19616},
+  preview={preview_safe_rl.gif},
+  selected={false},
+  abstract={Reinforcement learning (RL) enables robots to acquire complex skills, but standard RL formulations do not guarantee that learned policies satisfy safety constraints, which limits their use in safety-critical settings. Existing safe RL methods with provable guarantees typically support only restricted classes of constraints and require unbiased estimators of the objective and constraint functions, which prevents their direct integration with state-of-the-art algorithms such as proximal policy optimization (PPO). In this paper, we extend the recently introduced robust safe gradient flow-based reinforcement learning (RSGF-RL) framework to overcome these limitations. Our formulation accommodates a general class of trajectory-level safety constraints, including chance constraints such as collision avoidance with a prescribed probability, and our analysis allows for biased value and gradient estimators. We show that, with high probability, the constraint violation throughout training is bounded by the estimator bias plus a term that vanishes as the number of rollouts grows, and decays to this level if the initial policy is unsafe. We also establish the convergence properties of the iterates to approximate KKT points of the original safe RL problem. Finally, we show that RSGF-RL implemented with PPO-style estimates enables zero-shot sim-to-real deployment of whole-body control policies on a Unitree G1 humanoid and collision-free waypoint navigation on a Crazyflie drone.}
+}
+
+@inproceedings{esteban2026shooting,
   title={Shooting for Contact: Contact-Implicit Multiple Shooting for Dynamic Motion Retargeting},
   author={Esteban, Sergio A and Siu, Jason H K and Mach, Derrick and Li, Junheng and Kurtz, Vince and Burdick, Joel W and Ames, Aaron D},
-  journal={arXiv preprint arXiv:2608.03116},
+  booktitle={IEEE-RAS International Conference on Humanoid Robots (Humanoids)},
   year={2026},
   arxiv={2608.03116},
   pdf={https://arxiv.org/pdf/2608.03116},
@@ -15,10 +28,10 @@
   abstract={Motion retargeting approaches often prioritize kinematic similarity over whole-body dynamics, contact consistency, and actuation limits, yielding references that are difficult for reinforcement learning (RL) policies to reproduce, particularly for contact-rich behaviors. We present a contact-implicit, direct simulation-based multiple-shooting (DSMS) framework that transforms kinematically feasible references into dynamically feasible whole-body trajectories. By embedding a differentiable simulator within a nonlinear program, DSMS resolves contact, friction, impacts, self-collision, and joint limits internally while enforcing tracking, actuation, and task constraints without prescribing a contact schedule or introducing explicit contact constraints. Compared with existing retargeting methods, DSMS accelerates motion-imitation RL training and yields policies with high success rates and low tracking error. We further demonstrate zero-shot sim-to-real transfer on the Unitree G1 through command-conditioned contact-rich crawling and a highly dynamic 180-degree jump-turn.}
 }
 
-@article{li2026mpcrl,
+@inproceedings{li2026mpcrl,
   title={Accelerating and Scaling MPC-Guided Reinforcement Learning for Humanoid Locomotion and Manipulation},
   author={Li, Junheng and Wu, Liang and Esteban, Sergio A and Yang, Lizhi and Drgo\v{n}a, J\'an and Ames, Aaron D},
-  journal={arXiv preprint arXiv:2606.05687},
+  booktitle={IEEE-RAS International Conference on Humanoid Robots (Humanoids)},
   year={2026},
   arxiv={2606.05687},
   pdf={https://arxiv.org/pdf/2606.05687},

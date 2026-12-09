@@ -3,7 +3,7 @@ layout: page
 title: Raytheon
 description: Test and support equipment for aerospace hardware.
 img: assets/img/raytheon/raytheon_self_cropped.jpg
-importance: 3
+importance: 4
 category: Engineering
 related_publications: false
 ---

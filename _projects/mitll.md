@@ -3,7 +3,7 @@ layout: page
 title: MIT Lincoln Lab
 description: Design, fabrication, and control of a low earth orbit (LEO) oriented gimbal system for precision space-to-earth pointing.
 img: assets/img/mitll/mitll_logo.png
-importance: 2
+importance: 3
 category: Engineering
 related_publications: false
 ---

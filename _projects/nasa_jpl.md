@@ -3,7 +3,7 @@ layout: page
 title: NASA Jet Propulsion Lab
 description: Mars Perseverance Rover mobility and mechanical design for Robosimian.
 img: assets/img/nasa_jpl/rover_self.jpg
-importance: 1
+importance: 2
 category: Engineering
 related_publications: false
 ---
